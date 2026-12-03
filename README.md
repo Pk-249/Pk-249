@@ -1,158 +1,169 @@
-\<!--
-&#x20; Muhammad Ismail | Premium GitHub Profile
-&#x20; Theme: Emerald Cyber
-&#x20; Background: #0D1117
-&#x20; Accent: #10B981
-\-->
 
-\<!-- ================ HERO HEADER ================ -->
+<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:022C22,40:065F46,100:10B981&text=MUHAMMAD%20ISMAIL&fontColor=FFFFFF&fontSize=45&fontAlignY=38&desc=WEB%20DEVELOPER%20%7C%20DESIGNER%20%7C%20CREATIVE%20ENGINEER&descAlignY=58&descSize=13&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:022C22,40:065F46,100:10B981\&text=MUHAMMAD%20ISMAIL\&fontColor=FFFFFF\&fontSize=45\&fontAlignY=38\&desc=WEB%20DEVELOPER%20%7C%20DESIGNER%20%7C%20CREATIVE%20ENGINEER\&descAlignY=58\&descSize=13\&animation=fadeIn)" width="100%" />
-\</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:7C3AED,50:0891B2,100:10B981&text=MUHAMMAD%20ISMAIL&fontColor=FFFFFF&fontSize=38&fontAlignY=38&desc=Developer%20%7C%20Designer%20%7C%20Creator&descAlignY=58&animation=fadeIn" width="100%"/>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&repeat=true&width=750&height=55&lines=Crafting+Beautiful+Digital+Experiences;Building+Modern+Web+Applications;Designing+Interfaces+That+Matter;Turning+Creative+Ideas+Into+Reality;Learning.+Building.+Innovating](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=3000\&pause=1000\&color=10B981\&center=true\&vCenter=true\&repeat=true\&width=750\&height=55\&lines=Crafting+Beautiful+Digital+Experiences;Building+Modern+Web+Applications;Designing+Interfaces+That+Matter;Turning+Creative+Ideas+Into+Reality;Learning.+Building.+Innovating)." />
-\</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+space!;Building+creative+digital+experiences.;Learning+Next.js+%26+Cloud+Engineering." alt="Typing animation"/>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=PK-249&label=PROFILE%20VIEWS&color=10B981&style=for-the-badge](https://komarev.com/ghpvc/?username=PK-249\&label=PROFILE%20VIEWS\&color=10B981\&style=for-the-badge)" />   \<img src="[https://img.shields.io/github/followers/PK-249?label=FOLLOWERS&style=for-the-badge&color=064E3B&logo=github](https://img.shields.io/github/followers/PK-249?label=FOLLOWERS\&style=for-the-badge\&color=064E3B\&logo=github)" />   \<img src="[https://img.shields.io/badge/OPEN%20TO-COLLABORATION-10B981?style=for-the-badge](https://img.shields.io/badge/OPEN%20TO-COLLABORATION-10B981?style=for-the-badge)" /> \</p>
+<br/>
 
-\<p align="center">   \<a href="[http://dualportfolio-five.vercel.app](http://dualportfolio-five.vercel.app)">     \<img src="[https://img.shields.io/badge/EXPLORE%20PORTFOLIO-10B981?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/EXPLORE%20PORTFOLIO-10B981?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a>   \<a href="mailto\:muhammadismail249007\@gmail.com">     \<img src="[https://img.shields.io/badge/LET](https://img.shields.io/badge/LET)'S%20CONNECT-064E3B?style=for-the-badge&logo=gmail&logoColor=white" />   \</a> \</p>
+<a href="https://github.com/PK-249">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="http://dualportfolio-five.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
-\<br/>
+</div>
 
-\<!-- ================ ABOUT ================ -->
+---
 
-\<h2 align="center">◈ ABOUT ME\</h2>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" width="340" />
-\</p>
+## 👋 ABOUT ME
 
-\<p align="center">
-&#x20; I'm \<b>Muhammad Ismail\</b>, a web developer and designer from Nigeria.
-&#x20; \<br/>
-&#x20; I love transforming ideas into elegant, functional and meaningful digital experiences.
-\</p>
+**Developer • Designer • Creative Thinker**
 
-\<p align="center">   My approach combines creative design, modern development technologies and a passion for continuous learning. \</p>
+I'm Muhammad Ismail, a developer from Nigeria 🇳🇬 who enjoys turning ideas into digital experiences.
 
-\<table align="center">   \<tr>     \<td>🌍\</td>     \<td>\<b>Location\</b>\</td>     \<td>Nigeria 🇳🇬\</td>   \</tr>   \<tr>     \<td>💻\</td>     \<td>\<b>Focus\</b>\</td>     \<td>Web Development & UI/UX Design\</td>   \</tr>   \<tr>     \<td>🌱\</td>     \<td>\<b>Currently Learning\</b>\</td>     \<td>Next.js & Cloud Engineering\</td>   \</tr>   \<tr>     \<td>🤝\</td>     \<td>\<b>Collaboration\</b>\</td>     \<td>Open to Interesting Projects\</td>   \</tr>   \<tr>     \<td>🎯\</td>     \<td>\<b>Goal\</b>\</td>     \<td>Build Innovative Digital Products\</td>   \</tr> \</table>
+I love experimenting with technologies, creating modern interfaces and building useful applications.
 
-\<br/>
+| 💻 Development | 🎨 Design | 🚀 Growth |
+|:---:|:---:|:---:|
+| Building applications | Creating interfaces | Learning every day |
 
-\<!-- ================ TECH STACK ================ -->
+</div>
 
-\<h2 align="center">◈ TECH STACK & ARSENAL\</h2>
+---
 
-\<p align="center">   \<i>Technologies I use to bring ideas to life.\</i> \</p>
+<div align="center">
 
-\<h3 align="center">Languages\</h3>
+## 🧰 TECHNOLOGY STACK
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,python,kotlin&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,python,kotlin\&theme=dark)" /> \</p>
+### Programming Languages
 
-\<h3 align="center">Frontend Development\</h3>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="52" alt="JavaScript"/></a>&nbsp;
+<a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" width="52" alt="TypeScript"/></a>&nbsp;
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" width="52" alt="Python"/></a>&nbsp;
+<a href="https://kotlinlang.org/"><img src="https://skillicons.dev/icons?i=kotlin" width="52" alt="Kotlin"/></a>&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="52" alt="HTML"/></a>&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="52" alt="CSS"/></a>
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark](https://skillicons.dev/icons?i=react,nextjs,tailwind\&theme=dark)" />
-\</p>
+### Frontend & Design
 
-\<h3 align="center">Backend & Database\</h3>
+<a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="52" alt="React"/></a>&nbsp;
+<a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs" width="52" alt="Next.js"/></a>&nbsp;
+<a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind" width="52" alt="Tailwind"/></a>&nbsp;
+<a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma" width="52" alt="Figma"/></a>
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,firebase,supabase,dotnet&theme=dark](https://skillicons.dev/icons?i=nodejs,firebase,supabase,dotnet\&theme=dark)" />
-\</p>
+### Backend & Database
 
-\<h3 align="center">Cloud & Development Tools\</h3>
+<a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" width="52" alt="Node.js"/></a>&nbsp;
+<a href="https://firebase.google.com/"><img src="https://skillicons.dev/icons?i=firebase" width="52" alt="Firebase"/></a>&nbsp;
+<a href="https://supabase.com/"><img src="https://skillicons.dev/icons?i=supabase" width="52" alt="Supabase"/></a>&nbsp;
+<a href="https://dotnet.microsoft.com/"><img src="https://skillicons.dev/icons?i=dotnet" width="52" alt=".NET"/></a>
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=gcp,linux,git,github,vscode,figma&theme=dark](https://skillicons.dev/icons?i=gcp,linux,git,github,vscode,figma\&theme=dark)" />
-\</p>
+### Tools & Cloud
 
-\<br/>
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="52" alt="Git"/></a>&nbsp;
+<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="52" alt="GitHub"/></a>&nbsp;
+<a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" width="52" alt="VS Code"/></a>&nbsp;
+<a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" width="52" alt="Linux"/></a>&nbsp;
+<a href="https://cloud.google.com/"><img src="https://skillicons.dev/icons?i=gcp" width="52" alt="Google Cloud"/></a>
 
-\<!-- ================ TERMINAL ================ -->
+</div>
 
-\<h2 align="center">◈ DEVELOPER TERMINAL\</h2>
+---
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=15&duration=2500&pause=1000&color=10B981&center=true&vCenter=true&multiline=true&width=650&height=120&lines=%24+whoami;Muhammad+Ismail](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=500\&size=15\&duration=2500\&pause=1000\&color=10B981\&center=true\&vCenter=true\&multiline=true\&width=650\&height=120\&lines=%24+whoami;Muhammad+Ismail);>+Web+Developer+%26+Designer;>+Building+the+future+one+line+at+a+time.;%24+echo+%22Never+stop+learning%22" />
-\</p>
+<div align="center">
 
-\<br/>
+## 🎯 CURRENT FOCUS
 
-\<!-- ================ GITHUB STATS ================ -->
+<table>
+<tr>
+<td align="center" width="50%">
 
-\<h2 align="center">◈ GITHUB ANALYTICS\</h2>
+<img src="https://skillicons.dev/icons?i=nextjs" width="65"/>
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=PK-249&show_icons=true&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=10B981&text_color=FFFFFF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=PK-249\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=10B981\&icon_color=10B981\&text_color=FFFFFF\&rank_icon=github)" />   \<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=PK-249&theme=transparent&hide_border=true&background=0D1117&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=FFFFFF&dates=888888](https://github-readme-streak-stats.herokuapp.com/?user=PK-249\&theme=transparent\&hide_border=true\&background=0D1117\&ring=10B981\&fire=10B981\&currStreakLabel=10B981\&sideLabels=FFFFFF\&dates=888888)" /> \</p>
+**NEXT.JS**
 
-\<p align="center">
-&#x20; \<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=PK-249&layout=compact&hide_border=true&bg_color=0D1117&title_color=10B981&text_color=FFFFFF&langs_count=10](https://github-readme-stats.vercel.app/api/top-langs/?username=PK-249\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=10B981\&text_color=FFFFFF\&langs_count=10)" />
-\</p>
+Modern web development
 
-\<br/>
+</td>
+<td align="center" width="50%">
 
-\<!-- ================ CONTRIBUTION GRAPH ================ -->
+<img src="https://skillicons.dev/icons?i=gcp" width="65"/>
 
-\<h2 align="center">◈ CONTRIBUTION ACTIVITY\</h2>
+**CLOUD ENGINEERING**
 
-\<p align="center">   \<a href="[https://github.com/PK-249](https://github.com/PK-249)">     \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=PK-249&bg_color=0D1117&color=10B981&line=10B981&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CONTRIBUTION%20GRAPH](https://github-readme-activity-graph.vercel.app/graph?username=PK-249\&bg_color=0D1117\&color=10B981\&line=10B981\&point=FFFFFF\&area=true\&hide_border=true\&custom_title=MY%20CONTRIBUTION%20GRAPH)" width="100%" />   \</a> \</p>
+Infrastructure and deployment
 
-\<br/>
+</td>
+</tr>
+</table>
 
-\<!-- ================ CONTRIBUTION SNAKE ================ -->
+</div>
 
-\<h2 align="center">◈ CONTRIBUTION SNAKE\</h2>
+---
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/PK-249/PK-249/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/PK-249/PK-249/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Animated GitHub contribution snake" /> \</p>
+<div align="center">
 
-\<br/>
+## 🌟 FEATURED PROJECT
 
-\<!-- ================ TROPHIES ================ -->
+<a href="https://github.com/PK-249/dualportfolio">
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=PK-249&repo=dualportfolio&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=7C3AED&text_color=FFFFFF" width="85%" alt="Dual Portfolio"/>
+</a>
 
-\<h2 align="center">◈ GITHUB ACHIEVEMENTS\</h2>
+**DUAL PORTFOLIO**
 
-\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=PK-249&theme=matrix&no-frame=true&no-bg=true&margin-w=10&column=6](https://github-profile-trophy.vercel.app/?username=PK-249\&theme=matrix\&no-frame=true\&no-bg=true\&margin-w=10\&column=6)" width="100%" /> \</p>
+My personal portfolio showcasing my development work and creativity.
 
-\<br/>
+<a href="http://dualportfolio-five.vercel.app">
+<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-10B981?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
-\<!-- ================ FEATURED PROJECTS ================ -->
+</div>
 
-\<h2 align="center">◈ FEATURED PROJECTS\</h2>
+---
 
-\<p align="center">
-&#x20; \<i>A selection of my development work.\</i>
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/PK-249/dualportfolio](https://github.com/PK-249/dualportfolio)">
-&#x20;   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=PK-249&repo=dualportfolio&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=10B981&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/pin/?username=PK-249\&repo=dualportfolio\&hide_border=true\&bg_color=0D1117\&title_color=10B981\&icon_color=10B981\&text_color=FFFFFF)" />
-&#x20; \</a>
-\</p>
+## 📊 GITHUB STATISTICS
 
-\<p align="center">   \<a href="[http://dualportfolio-five.vercel.app](http://dualportfolio-five.vercel.app)">     \<img src="[https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-10B981?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-10B981?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a> \</p>
+<img src="https://github-stats-extended.vercel.app/api?username=PK-249&show_icons=true&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=7C3AED&text_color=FFFFFF" width="90%" alt="GitHub Statistics"/>
 
-\<br/>
+<br/><br/>
 
-\<!-- ================ CONNECT ================ -->
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=PK-249&layout=compact&hide_border=true&bg_color=0D1117&title_color=10B981&text_color=FFFFFF&langs_count=8" width="90%" alt="Top Languages"/>
 
-\<h2 align="center">◈ LET'S CONNECT\</h2>
+<br/><br/>
 
-\<p align="center">   I'm always open to meeting creative minds, collaborating on exciting projects and exploring new opportunities. \</p>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PK-249&bg_color=0D1117&color=10B981&line=7C3AED&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity"/>
 
-\<p align="center">   \<a href="[https://github.com/PK-249](https://github.com/PK-249)">     \<img src="[https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/Mudee24](https://www.linkedin.com/in/Mudee24)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://www.x.com/Mudee24](https://www.x.com/Mudee24)">     \<img src="[https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=for-the-badge\&logo=x\&logoColor=white)" />   \</a>   \<a href="[https://discord.com/users/Mudee24](https://discord.com/users/Mudee24)">     \<img src="[https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" />   \</a> \</p>
+</div>
 
-\<p align="center">   \<a href="mailto\:muhammadismail249007\@gmail.com">     \<img src="[https://img.shields.io/badge/EMAIL%20ME-10B981?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL%20ME-10B981?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+---
 
-\<br/>
+<div align="center">
 
-\<!-- ================ FOOTER ================ -->
+## 🌐 CONNECT WITH ME
 
-\<p align="center">
-&#x20; \<i>"Great digital experiences are built where creativity meets technology."\</i>
-\</p>
+<a href="https://github.com/PK-249"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub"/></a>&nbsp;
+<a href="https://linkedin.com/in/Mudee24"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn"/></a>&nbsp;
+<a href="https://x.com/Mudee24"><img src="https://cdn.simpleicons.org/x/FFFFFF" width="48" alt="X"/></a>&nbsp;
+<a href="https://discord.com/users/Mudee24"><img src="https://cdn.simpleicons.org/discord/5865F2" width="48" alt="Discord"/></a>&nbsp;
+<a href="mailto:muhammadismail249007@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="48" alt="Email"/></a>
 
-\<p align="center">   \<b>Thanks for visiting my profile!\</b> \</p>
+<br/><br/>
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:10B981,50:065F46,100:022C22&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:10B981,50:065F46,100:022C22\&height=130\&section=footer)" width="100%" /> \</p>
+**LET'S BUILD SOMETHING AMAZING!**
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:7C3AED,50:0891B2,100:10B981" width="100%"/>
+
+**Crafted with creativity by Muhammad Ismail · PK-249**
+
+</div>
