@@ -225,11 +225,17 @@ A portfolio project showcasing my development work, creativity, and digital pres
 
 ## `[0x06]` ▸ TROPHIES & MILESTONES
 
-<div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=PK-249&theme=algolia&no-frame=true&no-bg=true&margin-w=6&column=6" width="100%" alt="GitHub Trophies" />
+<h2 align="center">🏆 GitHub Trophies</h2>
 
-</div>
+<p align="center">
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=PK-249&theme=matrix&no-frame=true&row=1&column=7"
+    alt="GitHub Trophies"
+  />
+</p>
+
+
 
 ---
 
